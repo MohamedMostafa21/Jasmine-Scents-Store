@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المنتجات - عطور الياسمين</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <main class="products-page">
+    <div class="container-custom">
+      <!-- Breadcrumb -->
+      <div class="breadcrumb-custom">
+        <a href="../index.html">الرئيسية</a>
+        <span class="separator">/</span>
+        <span class="current">المنتجات</span>
+      </div>
+
+      <h2 class="section-title">جميع العطور</h2>
+
+      <!-- Filters -->
+      <div class="filters-bar">
+        <div class="filter-group">
+          <label for="filterCategory"><i class="fas fa-filter"></i> التصنيف</label>
+          <select id="filterCategory">
+            <option value="">جميع التصنيفات</option>
+            <option value="زهري">زهري</option>
+            <option value="خشبي">خشبي</option>
+            <option value="فاكهي">فاكهي</option>
+            <option value="حلو">حلو</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="filterPrice"><i class="fas fa-tag"></i> السعر</label>
+          <select id="filterPrice">
+            <option value="">جميع الأسعار</option>
+            <option value="0-200">أقل من 200 ر.س</option>
+            <option value="200-300">200 - 300 ر.س</option>
+            <option value="300-500">أكثر من 300 ر.س</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="filterSize"><i class="fas fa-ruler-combined"></i> الحجم</label>
+          <select id="filterSize">
+            <option value="">جميع الأحجام</option>
+            <option value="50ml">50ml</option>
+            <option value="75ml">75ml</option>
+            <option value="100ml">100ml</option>
+          </select>
+        </div>
+
+        <div class="filter-actions">
+          <button class="btn-outline-custom" id="filterReset" style="padding: 10px 20px; font-size: 0.9rem;">
+            <i class="fas fa-redo"></i> إعادة تعيين
+          </button>
+        </div>
+      </div>
+
+      <p class="products-count" id="productsCount"></p>
+
+      <!-- Products Grid -->
+      <div class="products-grid" id="productsGrid">
+        <div class="loading-spinner"><div class="spinner"></div></div>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="../js/products.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>عطور الياسمين - الرئيسية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Hero Slider -->
+  <section class="hero-section">
+    <div class="slider-wrapper" id="sliderWrapper">
+      <div class="slider-track"></div>
+      <button class="slider-btn-prev"><i class="fas fa-chevron-right"></i></button>
+      <button class="slider-btn-next"><i class="fas fa-chevron-left"></i></button>
+      <div class="slider-dots"></div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="categories-section">
+    <div class="container-custom">
+      <h2 class="section-title">تصنيفات العطور</h2>
+      <div class="categories-grid" id="categoriesGrid">
+        <div class="loading-spinner"><div class="spinner"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="featured-section">
+    <div class="container-custom">
+      <h2 class="section-title">عطور مميزة</h2>
+      <div class="products-grid" id="featuredGrid">
+        <div class="loading-spinner"><div class="spinner"></div></div>
+      </div>
+      <div style="text-align: center; margin-top: 40px;">
+        <a href="pages/products.html" class="btn-outline-custom">
+          <i class="fas fa-th-large"></i> عرض جميع المنتجات
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us Section -->
+  <section class="categories-section" style="background: var(--bg-dark);">
+    <div class="container-custom">
+      <h2 class="section-title">لماذا عطور الياسمين؟</h2>
+      <div class="categories-grid">
+        <div class="category-card">
+          <i class="fas fa-gem"></i>
+          <h3>جودة عالية</h3>
+          <p>عطور مصنوعة من أجود المكونات الطبيعية</p>
+        </div>
+        <div class="category-card">
+          <i class="fas fa-shipping-fast"></i>
+          <h3>شحن سريع</h3>
+          <p>توصيل لجميع مناطق المملكة خلال 3 أيام</p>
+        </div>
+        <div class="category-card">
+          <i class="fas fa-undo-alt"></i>
+          <h3>إرجاع سهل</h3>
+          <p>سياسة إرجاع مرنة خلال 14 يوم</p>
+        </div>
+        <div class="category-card">
+          <i class="fas fa-headset"></i>
+          <h3>دعم فني</h3>
+          <p>فريق دعم متاح 24/7 لخدمتكم</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script type="module" src="js/home.js"></script>
+</body>
+</html>

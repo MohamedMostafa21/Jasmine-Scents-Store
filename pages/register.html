@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إنشاء حساب - عطور الياسمين</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <main class="auth-page">
+    <div class="auth-card">
+      <h2><i class="fas fa-user-plus"></i> إنشاء حساب</h2>
+      <p class="auth-subtitle">أنشئ حسابك الآن واستمتع بتجربة تسوق مميزة</p>
+
+      <form id="registerForm" novalidate>
+        <div class="alert-msg"></div>
+
+        <div class="form-group">
+          <label for="regName">الاسم الكامل</label>
+          <input type="text" id="regName" placeholder="أدخل اسمك الكامل" autocomplete="name">
+          <div class="error-msg"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="regEmail">البريد الإلكتروني</label>
+          <input type="email" id="regEmail" placeholder="example@email.com" autocomplete="email">
+          <div class="error-msg"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="regPhone">رقم الهاتف (اختياري)</label>
+          <input type="tel" id="regPhone" placeholder="05XXXXXXXX" autocomplete="tel">
+          <div class="error-msg"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="regPassword">كلمة المرور</label>
+          <input type="password" id="regPassword" placeholder="6 أحرف على الأقل (حروف + أرقام)" autocomplete="new-password">
+          <div class="error-msg"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="regConfirmPassword">تأكيد كلمة المرور</label>
+          <input type="password" id="regConfirmPassword" placeholder="أعد كتابة كلمة المرور" autocomplete="new-password">
+          <div class="error-msg"></div>
+        </div>
+
+        <button type="submit" class="btn-primary-custom">
+          <i class="fas fa-user-plus"></i> إنشاء الحساب
+        </button>
+      </form>
+
+      <div class="auth-footer">
+        لديك حساب بالفعل؟ <a href="login.html">تسجيل الدخول</a>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="../js/auth.js"></script>
+</body>
+</html>
