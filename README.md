@@ -1,4 +1,4 @@
-# عطور الياسمين - Yasmin Perfumes 🌸
+# عطور الياسمين - Yasmin Perfumes
 
 An Arabic e-commerce website for selling perfumes, built with **HTML, CSS, and Vanilla JavaScript (ES6)** — no frameworks or ready-made components.
 
